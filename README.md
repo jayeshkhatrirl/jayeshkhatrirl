@@ -1,38 +1,145 @@
-<h1 align="center">Hi 👋, I'm Jayesh Khatri</h1>
-<h3 align="center">A passionate Full Stack Web Developer from India.</h3>
+# Hey, I'm Jayesh Khatri 👋
 
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=jayeshkhatrirl&label=Profile%20views&color=0e75b6&style=flat" alt="jayeshkhatrirl" /> </p>
+### Java Backend Engineer \| Distributed Systems \| Cloud-Native Development \| AI Engineering
 
-<p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=jayeshkhatrirl" alt="jayeshkhatrirl" /></a> </p>
+I build backend applications, distributed systems and cloud-native
+solutions using Java and modern engineering technologies.
 
-<p align="left"> <a href="https://twitter.com/" target="blank"><img src="https://img.shields.io/twitter/follow/?logo=twitter&style=for-the-badge" alt="" /></a> </p>
+Currently working as a **Custom Software Engineering Analyst at
+Accenture**, with 2+ years of professional software development
+experience.
 
-- 🌱 I’m currently learning and working on **Machine Learning.**
+I'm interested in backend architecture, system design, distributed
+systems, performance engineering, AI-powered applications and
+open-source software.
 
-- 📝 I write on [https://www.quora.com/profile/Jayesh-Khatri-55](https://www.quora.com/profile/Jayesh-Khatri-55)
+------------------------------------------------------------------------
 
-- 💬 Ask me about **Full Stack - MERN things like any basics, frameworks and libraries along with about Tailwind CSS, JavaScript, etc.**
+## 🚀 About Me
 
-- 📫 How to reach me **khatrijayeshrl@gmail.com**
+-   💻 Backend engineer focused on **Java, Spring Boot and
+    microservices**.
+-   🏗️ Interested in scalable, resilient and event-driven architectures.
+-   ☁️ Exploring cloud-native technologies, containerization and CI/CD.
+-   🤖 Building AI-powered applications using **Spring AI, RAG and LLM
+    integrations**.
+-   🧠 Continuously learning system design, distributed systems and
+    software architecture.
+-   🌱 Exploring open-source contributions and collaborating with
+    developer communities.
 
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://linkedin.com/in/jayesh khatri" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="jayesh khatri" height="30" width="40" /></a>
-<a href="https://fb.com/jayesh khatri" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/facebook.svg" alt="jayesh khatri" height="30" width="40" /></a>
-<a href="https://instagram.com/jaye.sshhhh" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="jaye.sshhhh" height="30" width="40" /></a>
-</p>
+------------------------------------------------------------------------
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://getbootstrap.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bootstrap/bootstrap-plain-wordmark.svg" alt="bootstrap" width="40" height="40"/> </a> <a href="https://www.cprogramming.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" alt="c" width="40" height="40"/> </a> <a href="https://www.w3schools.com/cpp/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="cplusplus" width="40" height="40"/> </a> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://reactjs.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="react" width="40" height="40"/> </a> <a href="https://nodejs.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg" alt="Node.js" width="40" height="40"/> </a> <a href="https://mongodb.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original-wordmark.svg" alt="MongoDB" width="40" height="40"/> </a> <a href="https://express.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/express/express-original-wordmark.svg" alt="Express.js" width="40" height="40" /> </a> </p>
+## 🛠️ Tech Stack
 
-<p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=jayeshkhatrirl&show_icons=true&locale=en&layout=compact" alt="jayeshkhatrirl" /></p>
+### Languages
 
-<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=jayeshkhatrirl&show_icons=true&locale=en" alt="jayeshkhatrirl" /></p>
+![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
 
-<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=jayeshkhatrirl&" alt="jayeshkhatrirl" /></p>
+### Backend Development
 
+![Spring
+Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white)
+![Spring
+Framework](https://img.shields.io/badge/Spring_Framework-6DB33F?style=for-the-badge&logo=spring&logoColor=white)
+![Hibernate](https://img.shields.io/badge/Hibernate-59666C?style=for-the-badge&logo=hibernate&logoColor=white)
+![Apache
+Kafka](https://img.shields.io/badge/Apache_Kafka-231F20?style=for-the-badge&logo=apachekafka&logoColor=white)
+![Redis](https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white)
 
-<!---
-jayeshkhatrirl/jayeshkhatrirl is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-You can click the Preview link to take a look at your changes.
---->
+### Databases & Storage
+
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
+![MinIO](https://img.shields.io/badge/MinIO-C72E49?style=for-the-badge&logo=minio&logoColor=white)
+
+### Cloud, DevOps & Infrastructure
+
+![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonwebservices&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
+
+### AI Engineering
+
+![Spring
+AI](https://img.shields.io/badge/Spring_AI-6DB33F?style=for-the-badge&logo=spring&logoColor=white)
+![LLM
+Integration](https://img.shields.io/badge/LLM_Integration-412991?style=for-the-badge)
+![RAG](https://img.shields.io/badge/RAG-7B61FF?style=for-the-badge)
+
+### Developer Tools
+
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+![Visual Studio
+Code](https://img.shields.io/badge/Visual_Studio_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
+![IntelliJ
+IDEA](https://img.shields.io/badge/IntelliJ_IDEA-000000?style=for-the-badge&logo=intellijidea&logoColor=white)
+![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
+
+------------------------------------------------------------------------
+
+## 💡 Featured Projects
+
+### AI-Driven Code Generation SaaS Platform
+
+*Spring Boot · Spring AI · Kubernetes · SSE · MinIO*
+
+An AI-powered platform that turns natural-language prompts into React
+applications, with real-time generation and live previews.
+
+**Engineering focus:** - AI-powered code generation and LLM
+integration. - Real-time response streaming using Server-Sent Events. -
+Kubernetes-based build and preview infrastructure. - Persistent project
+storage and multi-tenant architecture.
+
+### Distributed Payment Gateway Platform
+
+*Spring Boot · WebFlux · Apache Kafka · Resilience4j*
+
+A distributed payment processing platform focused on transaction
+consistency, secure data handling and fault tolerance.
+
+**Engineering focus:** - Event-driven microservices architecture. - Saga
+pattern and Transactional Outbox. - Resilient payment workflows using
+circuit breakers. - Secure card-data handling and webhook delivery.
+
+<!-- > Project repositories, implementation details, architecture diagrams
+> and verified benchmarks will be linked here as they are published. -->
+
+------------------------------------------------------------------------
+
+## 🧠 Areas of Interest
+
+-   Distributed Systems & Microservices Architecture
+-   Low-Level Design & High-Level Design
+-   Event-Driven Architecture
+-   Scalability, Reliability & Fault Tolerance
+-   Cloud-Native Applications
+-   AI Engineering & LLM-powered Applications
+-   Open-Source Software Development
+
+------------------------------------------------------------------------
+
+## 🏅 Certifications
+
+-   AWS Certified Cloud Practitioner
+-   AWS Certified Developer - Associate
+-   Claude Certified Associate - Foundations
+-   Claude Certified Developer - Foundations
+
+------------------------------------------------------------------------
+
+## 🤝 Let's Connect
+
+I'm always interested in discussing backend engineering, distributed
+systems, cloud technologies, AI engineering and open-source
+collaboration.
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](YOUR_LINKEDIN_URL)
+
+**Building. Learning. Contributing.**
